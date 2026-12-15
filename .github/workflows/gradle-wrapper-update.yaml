@@ -45,10 +45,10 @@ jobs:
   gradle:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: true
-      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
+      - uses: gradle/actions/setup-gradle@v6.5.0
         with:
           validate-wrappers: true
           gradle-home-cache-cleanup: true
